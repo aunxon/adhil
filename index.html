@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adhil | Personal Website</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+    .hero {
+      padding: 90px 0 70px;
+      display: grid;
+      gap: 18px;
+    }
+    .badge {
+      display: inline-block;
+      width: fit-content;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.15);
+      color: #93c5fd;
+      font-size: 0.9rem;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 6vw, 4.5rem);
+      line-height: 1.05;
+      max-width: 780px;
+    }
+    .hero p {
+      max-width: 700px;
+      color: #cbd5e1;
+      font-size: 1.08rem;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+    }
+    .btn-primary {
+      background: #3b82f6;
+      color: white;
+    }
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #e5e7eb;
+    }
+    section {
+      padding: 60px 0;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+    }
+    .muted {
+      color: #94a3b8;
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 22px;
+      border-radius: 18px;
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+    .card p {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+    .about-box {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 28px;
+      border-radius: 20px;
+    }
+    .contact-box {
+      text-align: center;
+      background: linear-gradient(135deg, rgba(59,130,246,0.18), rgba(168,85,247,0.16));
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 32px;
+      border-radius: 22px;
+    }
+    footer {
+      padding: 30px 0 50px;
+      color: #94a3b8;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 20px;
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding-top: 60px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Adhil</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#goals">Goals</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Builder • Entrepreneur • Learning Every Day</span>
+        <h1>I’m Adhil. I’m building my future through business, discipline, and creativity.</h1>
+        <p>
+          This is my personal website — a simple place to share who I am, what I’m working on,
+          and where I’m going. I’m focused on growth, learning, and building something meaningful.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects">View My Journey</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="muted">A short intro section that tells people who you are in a strong and simple way.</p>
+        <div class="about-box">
+          <p>
+            I’m Adhil, an 18-year-old from Kerala with a deep interest in business, self-improvement,
+            branding, and digital work. I like building things, learning fast, and pushing myself toward
+            a bigger future. My long-term goal is to create freedom through entrepreneurship and become
+            someone my family can be proud of.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>What I’m Working On</h2>
+        <p class="muted">You can replace these cards with your real projects, skills, or experiences.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Personal Growth</h3>
+            <p>I’m focused on discipline, faith, fitness, and improving my mindset every single day.</p>
+          </div>
+          <div class="card">
+            <h3>Business Journey</h3>
+            <p>I’m learning how to build online businesses, create brands, and turn ideas into real opportunities.</p>
+          </div>
+          <div class="card">
+            <h3>Creative Work</h3>
+            <p>I enjoy working on content, design ideas, branding concepts, and clean website experiences.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="container">
+        <h2>My Vision</h2>
+        <p class="muted">This section is great for making your website feel personal and powerful.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Build Freedom</h3>
+            <p>I want to build income, independence, and a life where I can support myself and my family.</p>
+          </div>
+          <div class="card">
+            <h3>Master Skills</h3>
+            <p>I’m committed to learning sales, branding, website creation, communication, and business strategy.</p>
+          </div>
+          <div class="card">
+            <h3>Create Impact</h3>
+            <p>I don’t just want money — I want a meaningful journey, strong character, and something real behind my name.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <h2>Let’s Connect</h2>
+          <p class="muted" style="margin: 12px auto 20px; color: #e2e8f0;">
+            You can add your email, Instagram, LinkedIn, or WhatsApp here.
+          </p>
+          <a class="btn btn-primary" href="mailto:yourmail@example.com">Email Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Adhil. Built with focus and ambition.</p>
+    </div>
+  </footer>
+</body>
+</html>
